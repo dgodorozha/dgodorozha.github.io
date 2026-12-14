@@ -180,6 +180,7 @@ input[type="range"].k::-moz-range-track { background: transparent; }
 .facts .points { margin: 0.4rem 0 0; padding-left: 1.1em; }
 .facts .points li + li { margin-top: 0.3rem; }
 .facts .points li::marker { color: var(--muted); }
+.facts .points + p { margin: 0.4rem 0 0; }
 .block--wide { margin-top: 3rem; }
 .facts-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem 3rem; align-items: start; }
 
