@@ -195,7 +195,7 @@ input[type="range"].k::-moz-range-track { background: transparent; }
 .timeline .when { font-family: var(--mono); font-size: var(--fs-label); color: var(--muted); }
 .timeline h3 { font-size: var(--fs-body); margin: 0.15rem 0 0.1rem; }
 .timeline .where { color: var(--text); }
-.timeline .note { font-size: var(--fs-small); color: var(--muted); margin-top: 0.3rem; }
+.timeline .note { font-size: var(--fs-small); color: var(--text); margin-top: 0.3rem; }
 .timeline--certs::before { background: var(--g-teal); }
 .timeline--certs li::before { border-color: var(--teal); }
 .timeline--other::before { background: var(--g-warm); }
@@ -223,7 +223,7 @@ input[type="range"].k::-moz-range-track { background: transparent; }
 .entries li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.3rem 1.5rem; padding: 1rem 0; border-bottom: 1px solid var(--line); align-items: baseline; }
 .entries .when { font-family: var(--mono); font-size: var(--fs-label); color: var(--muted); }
 .entries .what { font-weight: 500; color: var(--ink); }
-.entries .with, .entries .where { display: block; font-size: var(--fs-small); color: var(--muted); font-weight: 400; margin-top: 0.15rem; }
+.entries .with, .entries .where { display: block; font-size: var(--fs-small); color: var(--text); font-weight: 400; margin-top: 0.15rem; }
 .entries .what em { font-style: italic; font-weight: 400; }
 .entries .role { color: var(--ink); font-weight: 500; }
 
